@@ -4,7 +4,7 @@ Para que podamos ver las fotos de una galería utilizando Processwire con HANNA-
 
 * Hanna-code  
 
-Debe haber un hanna-code con nombre **busca** al que asignamos el siguiente código:  
+Debe haber un hanna-code con nombre ```busca``` al que asignamos el siguiente código:  
 
 
 ```
@@ -28,10 +28,10 @@ header("Content-type: application/json");
 
 * Web-service  
 
-Creamos un hijo de web-service (que a su vez es hijo de home) al que llamamos [[busca]] y le asignamos la plantilla hanna-code  
+Creamos un hijo de web-service (que a su vez es hijo de home) al que llamamos ```[[busca]]``` y le asignamos la plantilla hanna-code  
 
 
-* Configuración del JSon de las dos plantillas(foto y fotos)  
+* Configuración del JSon de las dos plantillas (foto y fotos)  
 
 En el JSon de ambas hay que decirle que muestre los siguientes campos: 
 
@@ -106,5 +106,5 @@ Y el Html que debe tener en el controlador:
                           </li><!--/.portfolio-item-->
                       </ul>  
                 </div> 
-
+  </div>
 ```
