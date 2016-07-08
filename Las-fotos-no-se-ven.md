@@ -2,7 +2,7 @@ Para que podamos ver las fotos de una galería utilizando Processwire con HANNA-
 
 ###Del lado del administrador  
 
-* Hanna-code  
+####Hanna-code  
 
 Debe haber un hanna-code con nombre ```busca``` al que asignamos el siguiente código:  
 
@@ -26,12 +26,12 @@ header("Content-type: application/json");
 	echo $paginas; return;
 ```
 
-* Web-service  
+####Web-service  
 
 Creamos un hijo de web-service (que a su vez es hijo de home) al que llamamos ```[[busca]]``` y le asignamos la plantilla hanna-code  
 
 
-* Configuración del JSon de las dos plantillas (foto y fotos)  
+####Configuración del JSon de las dos plantillas (foto y fotos)  
 
 En el JSon de ambas hay que decirle que muestre los siguientes campos: 
 
@@ -41,7 +41,7 @@ En el JSon de ambas hay que decirle que muestre los siguientes campos:
  
 ###Del lado del Código en Sublime Text    
 
-* Script head de foto.php  
+####Script head de foto.php  
 
 ```
 <script>
@@ -52,7 +52,7 @@ En el JSon de ambas hay que decirle que muestre los siguientes campos:
 
 ```
 
-* Script head de fotos.php  
+####Script head de fotos.php  
 
 ```
 <script>
@@ -130,7 +130,7 @@ angular.module('factories', [])
 	}
 })
 ```
-* Revisar la Url del archivo factories.js  
+####Revisar la Url del archivo factories.js  
 
 Ir al archivo factories.js y, dependiendo del servidor donde tengamos ubicada nuestra web será necesaria una u otra de las siguientes:  
 
