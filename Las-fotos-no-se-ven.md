@@ -1,6 +1,6 @@
 Para que podamos ver las fotos de una galería utilizando Processwire con HANNA-CODE hay que tener en cuenta los siguientes elementos:
 
-###Del lado del administrador  
+###1.-Del lado del administrador  
 
 ####Hanna-code  
 
@@ -39,7 +39,7 @@ En el JSon de ambas hay que decirle que muestre los siguientes campos:
 -Title  
 -Images  
  
-###Del lado del Código en Sublime Text    
+###2.-Del lado del Código en Sublime Text    
 
 ####Script head de foto.php  
 
@@ -109,7 +109,7 @@ Y el Html que debe tener en el controlador:
   </div>
 ```  
 
-* Codigo del archivo factories.php  
+####Codigo del archivo factories.php  
 
   Debe contener el código siguiente:
 
