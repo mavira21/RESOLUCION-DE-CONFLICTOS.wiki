@@ -39,7 +39,7 @@ En el JSon de ambas hay que decirle que muestre los siguientes campos:
 -Title  
 -Images  
  
-###Del lado del HTML  
+###Del lado del Código en Sublime Text    
 
 * Script head de foto.php  
 
@@ -107,4 +107,38 @@ Y el Html que debe tener en el controlador:
                       </ul>  
                 </div> 
   </div>
+```  
+
+* Codigo del archivo factories.php  
+
+  Debe contener el código siguiente:
+
 ```
+angular.module('factories', [])
+
+
+.factory('pw', function($http, $location) {
+
+	var webService = "http://mavira.bitnamiapp.com/bpod2/web-service/";
+
+	return {
+		busca: function(query){ 
+		return $http.post( webService + "busca/", {'query':query} ).then(function(response){
+		return response.data;
+			});
+		},
+	}
+})
+```
+* Revisar la Url del archivo factories.js  
+
+Ir al archivo factories.js y, dependiendo del servidor donde tengamos ubicada nuestra web será necesaria una u otra de las siguientes:  
+
+```
+	var webService = "http://nano.bitnamiapp.com/miweb/web-service/";
+
+```   
+
+```
+	var webService = "http://"+$location.$$host+"/web-service/";
+``` 
